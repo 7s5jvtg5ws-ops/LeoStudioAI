@@ -1,1 +1,1 @@
-{"name": "LeoStudioAI", "short_name": "LeoStudioAI", "start_url": "./index.html", "display": "standalone", "background_color": "#101019", "theme_color": "#101019", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name":"LeoStudioAI","short_name":"LeoStudioAI","start_url":"./","scope":"./","display":"standalone","background_color":"#111111","theme_color":"#111111","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
